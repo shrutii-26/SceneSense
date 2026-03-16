@@ -1,0 +1,19 @@
+# SceneSense — YOLOv8 Dataset Configuration
+# Edit paths and class names before training.
+# Generate automatically with: training/dataset_preparation.py generate_data_yaml()
+
+# Absolute paths (recommended) or relative to the data.yaml location
+train: data/images/train
+val: data/images/valid
+test: data/images/test # optional
+
+# Number of classes
+nc: 5
+
+# Class names — order MUST match your annotation label IDs (0, 1, 2 …)
+names:
+  - laptop
+  - cup
+  - phone
+  - keyboard
+  - monitor
